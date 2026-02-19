@@ -1,0 +1,4 @@
+,Expected Return,Volatility,Sharpe
+Min Variance,0.0301,0.0603,0.1669
+Max Sharpe (No Cap),0.2279,0.241,0.8624
+Max Sharpe (40% Cap),0.1663,0.1746,0.8383
